@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Terms &amp; Conditions - {{ owner.site }}{% endblock %}
+{% block content %}
+<section class="page-head reveal">
+  <h1>Terms &amp; Conditions</h1>
+  <p class="muted">Last updated: {{ policy_updated }}</p>
+</section>
+
+<article class="card legal">
+  <p>Welcome to {{ owner.site }}. By visiting or using this website you agree to these Terms &amp; Conditions. If you do not agree, please do not use the site.</p>
+
+  <h2>1. About the site</h2>
+  <p>{{ owner.site }} is the personal portfolio of {{ owner.name }}. It describes skills, projects and services and lets visitors send a website inquiry.</p>
+
+  <h2>2. Use of the site</h2>
+  <p>You agree to use the site only for lawful purposes. You must not:</p>
+  <ul>
+    <li>Try to break, overload or gain unauthorised access to the site or its servers.</li>
+    <li>Send spam, false information, or content that is illegal, abusive or harmful through the inquiry form.</li>
+    <li>Copy, scrape or reuse the site's design or content in a way that infringes our rights.</li>
+  </ul>
+
+  <h2>3. Inquiries and services</h2>
+  <p>Sending an inquiry does not create a contract. Any work, prices and timelines are agreed separately and in writing between you and {{ owner.name }} before a project starts. We may decline an inquiry for any reason.</p>
+
+  <h2>4. Intellectual property</h2>
+  <p>The text, design, code and other material on this site belong to {{ owner.name }} unless stated otherwise, and are protected by applicable copyright laws. You may view the site for personal use, but you may not reproduce or distribute its content without permission. Names and logos of third parties belong to their owners.</p>
+
+  <h2>5. Advertising and third-party content</h2>
+  <p>The site may display advertisements and link to third-party websites. We do not control and are not responsible for third-party ads, sites or services, or for any dealings you have with them.</p>
+
+  <h2>6. No warranties</h2>
+  <p>The site is provided "as is" and "as available". We do not promise that it will always be available, error-free or free of harmful components. Information on the site is for general information only (see the <a href="{{ url_for('disclaimer') }}">Disclaimer</a>).</p>
+
+  <h2>7. Limitation of liability</h2>
+  <p>To the fullest extent permitted by law, {{ owner.name }} is not liable for any indirect, incidental or consequential loss or damage arising from your use of, or inability to use, the site.</p>
+
+  <h2>8. Privacy</h2>
+  <p>Your use of the site is also governed by our <a href="{{ url_for('privacy') }}">Privacy Policy</a>.</p>
+
+  <h2>9. Changes</h2>
+  <p>We may change these terms or the site at any time. Continued use after a change means you accept the updated terms.</p>
+
+  <h2>10. Governing law</h2>
+  <p>These terms are governed by the laws of India. Any dispute will be handled by the courts of India, subject to any rights you have under the law where you live.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions about these terms? Email <a href="mailto:{{ owner.email }}">{{ owner.email }}</a>.</p>
+</article>
+{% endblock %}

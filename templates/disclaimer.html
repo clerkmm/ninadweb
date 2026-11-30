@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Disclaimer - {{ owner.site }}{% endblock %}
+{% block content %}
+<section class="page-head reveal">
+  <h1>Disclaimer</h1>
+  <p class="muted">Last updated: {{ policy_updated }}</p>
+</section>
+
+<article class="card legal">
+  <h2>General information</h2>
+  <p>The information on {{ owner.site }} is provided in good faith and for general information only. We make no promise about its completeness, accuracy or suitability for any particular purpose. You use the site and rely on its content at your own risk.</p>
+
+  <h2>Sample content</h2>
+  <p>Some projects, skills and resume details shown on this site may be examples or placeholders. They should not be treated as verified credentials or as a guarantee of any result.</p>
+
+  <h2>Not professional advice</h2>
+  <p>Nothing on this site is legal, financial or other professional advice. For such matters, consult a qualified professional.</p>
+
+  <h2>External links and ads</h2>
+  <p>This site may contain links to other websites and advertisements from third parties, including Google AdSense. We do not control, endorse or take responsibility for their content, products or services.</p>
+
+  <h2>Trademarks</h2>
+  <p>Any product or company names mentioned (such as Python, Java, Node.js, Flask or Google) belong to their respective owners and are used only to describe skills and tools. This site is not affiliated with or endorsed by them.</p>
+
+  <h2>Limitation of liability</h2>
+  <p>Under no circumstances will {{ owner.name }} be liable for any loss or damage arising from the use of this site or from reliance on its content.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:{{ owner.email }}">{{ owner.email }}</a>. See also our <a href="{{ url_for('privacy') }}">Privacy Policy</a> and <a href="{{ url_for('terms') }}">Terms &amp; Conditions</a>.</p>
+</article>
+{% endblock %}
